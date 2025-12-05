@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "418023772562",
+    "project_id": "take-search",
+    "storage_bucket": "take-search.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:418023772562:android:1ba8d3a058e61acd58f14b",
+        "android_client_info": {
+          "package_name": "com.taakeesearrchh"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCy0lbNlwf17CZ_3vermmMGXvpCJe_wLcs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
